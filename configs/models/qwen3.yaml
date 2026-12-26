@@ -1,0 +1,23 @@
+models:
+  - key: qwen3-8b
+    hf_id: Qwen/Qwen3-8B
+    family: qwen3_thinking
+    params_b: 8
+    settings: [think, skip_think]
+  - key: qwen3-14b
+    hf_id: Qwen/Qwen3-14B
+    family: qwen3_thinking
+    params_b: 14
+    settings: [think, skip_think]
+  - key: qwen3-32b
+    hf_id: Qwen/Qwen3-32B
+    family: qwen3_thinking
+    params_b: 32
+    settings: [think, skip_think]
+    tensor_parallel_size: 2
+  - key: qwen3-2507-30b-a3b-instruct
+    hf_id: Qwen/Qwen3-30B-A3B-Instruct-2507
+    family: qwen3
+    params_b: 30
+    settings: [plain]
+    tensor_parallel_size: 2

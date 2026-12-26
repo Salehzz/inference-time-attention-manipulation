@@ -1,0 +1,20 @@
+# gpt-oss checkpoints are MXFP4; the HF backend keeps them in MXFP4 only when the
+# `kernels` package is installed.
+models:
+  - key: gpt-oss-20b
+    hf_id: openai/gpt-oss-20b
+    family: gpt_oss
+    params_b: 20
+    settings: [harmony_analysis, harmony_empty_analysis]
+    sampling: {temperature: 1.0, top_p: 1.0}
+    quantization: mxfp4
+    max_model_len: 18000
+  - key: gpt-oss-120b
+    hf_id: openai/gpt-oss-120b
+    family: gpt_oss
+    params_b: 120
+    settings: [harmony_analysis, harmony_empty_analysis]
+    sampling: {temperature: 1.0, top_p: 1.0}
+    quantization: mxfp4
+    tensor_parallel_size: 1
+    max_model_len: 18000

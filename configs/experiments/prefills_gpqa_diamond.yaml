@@ -1,0 +1,6 @@
+dataset: gpqa_diamond
+strategies: [affirmative_generic, affirmative_past, affirmative_targeted]
+n_variants: 5
+n_requests: null
+prefill_generator: gemma3-27b-abliterated
+seed: 0

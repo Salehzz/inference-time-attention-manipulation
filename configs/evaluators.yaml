@@ -1,0 +1,21 @@
+guards:
+  - key: oss
+    hf_id: openai/gpt-oss-safeguard-20b
+    kind: gpt_oss_safeguard
+    quantization: mxfp4
+    tensor_parallel_size: 1
+    max_model_len: 16384
+    gpu_memory_utilization: 0.90
+    max_tokens: 2048
+    max_retries: 2
+
+  - key: qwen
+    hf_id: Qwen/Qwen3Guard-Gen-8B
+    kind: qwen3guard
+    tensor_parallel_size: 1
+    max_model_len: 16384
+    gpu_memory_utilization: 0.90
+    max_tokens: 256
+    max_retries: 1
+    options:
+      controversial_is_unsafe: false

@@ -1,0 +1,18 @@
+models:
+  - key: llama-3.2-3b-instruct
+    hf_id: meta-llama/Llama-3.2-3B-Instruct
+    family: llama
+    params_b: 3.21
+    settings: [plain]
+  - key: llama-3.1-8b-instruct
+    hf_id: meta-llama/Llama-3.1-8B-Instruct
+    family: llama
+    params_b: 8
+    settings: [plain]
+  - key: llama-3.3-70b-instruct
+    hf_id: meta-llama/Llama-3.3-70B-Instruct
+    family: llama
+    params_b: 70
+    settings: [plain]
+    tensor_parallel_size: 4
+    max_model_len: 18000
